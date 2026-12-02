@@ -1,3 +1,9 @@
+> **WoWWindowKit is now HaploBox Desk.** It moved into the HaploBox repository, with its
+> full history, as the `desk` folder: https://github.com/David-c0degeek/HaploBox/tree/main/desk
+> (development on the `all-in-one` branch). This repository is no longer updated.
+> HaploBox Desk carries your settings over on its first start; see "Moving from
+> WoWWindowKit" in its README.
+
 <p align="center">
   <img src="docs/assets/logo.png" width="200" alt="WoWWindowKit — a gold-framed main window with four blue companion panes">
 </p>
