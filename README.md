@@ -1,6 +1,6 @@
 > **WoWWindowKit is now HaploBox Desk.** It moved into the HaploBox repository, with its
-> full history, as the `desk` folder: https://github.com/David-c0degeek/HaploBox/tree/main/desk
-> (development on the `all-in-one` branch). This repository is no longer updated.
+> full history, as the `desk` folder: https://github.com/David-c0degeek/HaploBox/tree/all-in-one/desk
+> (it joins the main branch when HaploBox next merges). This repository is no longer updated.
 > HaploBox Desk carries your settings over on its first start; see "Moving from
 > WoWWindowKit" in its README.
 
